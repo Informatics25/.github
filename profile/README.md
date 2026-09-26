@@ -25,24 +25,24 @@ This GitHub Organization is a shared workspace for students of **Informatika Ang
 
 Our goal is to create a collaborative environment where everyone can:
 
-- 📚 Learn together
-- 💻 Build real-world projects
-- 🤝 Collaborate with classmates
-- 🌱 Improve programming skills
-- 🚀 Explore open source
-- 📖 Share learning resources
+* 📚 Learn together
+* 💻 Build real-world projects
+* 🤝 Collaborate with classmates
+* 🌱 Improve programming skills
+* 🚀 Explore open source
+* 📖 Share learning resources
 
 ---
 
 # 🎯 Our Goals
 
-- Learn Git & GitHub
-- Build collaborative projects
-- Practice software engineering
-- Document learning materials
-- Develop portfolios
-- Encourage knowledge sharing
-- Prepare for internships & careers
+* Learn Git & GitHub
+* Build collaborative projects
+* Practice software engineering
+* Document learning materials
+* Develop portfolios
+* Encourage knowledge sharing
+* Prepare for internships & careers
 
 ---
 
@@ -66,14 +66,14 @@ Our goal is to create a collaborative environment where everyone can:
 
 # 🚀 Featured Repositories
 
-| Repository | Description |
-|------------|-------------|
-| 🌐 Website | Official class website |
-| 📚 Learning | Programming learning resources |
+| Repository       | Description                     |
+| ---------------- | ------------------------------- |
+| 🌐 Website       | Official class website          |
+| 📚 Learning      | Programming learning resources  |
 | 💻 Mini Projects | Collaborative practice projects |
-| 📖 Docs | Documentation |
-| 🎨 UI Design | Design assets |
-| 📱 Mobile | Android & Flutter projects |
+| 📖 Docs          | Documentation                   |
+| 🎨 UI Design     | Design assets                   |
+| 📱 Mobile        | Android & Flutter projects      |
 
 ---
 
@@ -135,12 +135,12 @@ Our goal is to create a collaborative environment where everyone can:
 
 > Building strong mathematical thinking and programming fundamentals.
 
-- [x] Programming Fundamentals (C++)
-- [x] Computational Thinking
-- [x] Problem Solving
-- [x] Linear Algebra
-- [x] Calculus
-- [x] Introduction to Informatics
+* [x] Programming Fundamentals (C++)
+* [x] Computational Thinking
+* [x] Problem Solving
+* [x] Linear Algebra
+* [x] Calculus
+* [x] Introduction to Informatics
 
 ---
 
@@ -148,23 +148,36 @@ Our goal is to create a collaborative environment where everyone can:
 
 > Understanding how computers work and learning to build data-driven applications.
 
-- [x] Computer Architecture
-- [x] Algorithm Design & Analysis
-- [x] Database Fundamentals (SQL)
-- [x] Physics for Computing
-- [x] Data Modeling
-- [x] Basic Git & GitHub Collaboration
+* [x] Computer Architecture
+* [x] Algorithm Design & Analysis
+* [x] Database Fundamentals (SQL)
+* [x] Physics for Computing
+* [x] Data Modeling
+* [x] Basic Git & GitHub Collaboration
+
+---
+
+## 🚀 Semester 3 — Computer Science & Programming
+
+> Strengthening mathematical foundations, understanding operating systems and database management, and exploring different programming paradigms.
+
+* [ ] Statistics & Probability
+* [ ] Discrete Mathematics
+* [ ] Operating Systems
+* [ ] Database System Management
+* [ ] Programming Paradigms
+* [ ] Programming Laboratory II
 
 ---
 
 ## 🚀 Coming Next
 
-- [ ] Object-Oriented Programming
-- [ ] JavaScript
-- [ ] PHP / Laravel
-- [ ] REST API
-- [ ] Machine Learning
-- [ ] Open Source Contribution
+* [ ] Object-Oriented Programming
+* [ ] JavaScript
+* [ ] PHP / Laravel
+* [ ] REST API
+* [ ] Machine Learning
+* [ ] Open Source Contribution
 
 ---
 
@@ -221,21 +234,21 @@ Merge
 
 # 📜 Community Guidelines
 
-- Respect every contributor.
-- Write clean and readable code.
-- Use meaningful commit messages.
-- Review before merging.
-- Keep learning and helping others.
+* Respect every contributor.
+* Write clean and readable code.
+* Use meaningful commit messages.
+* Review before merging.
+* Keep learning and helping others.
 
 ---
 
 # 📈 Organization Progress
 
-- 🚀 Collaborative Projects
-- 📚 Learning Resources
-- 💻 Student Portfolio
-- 🌱 Open Source Journey
-- 🤝 Team Collaboration
+* 🚀 Collaborative Projects
+* 📚 Learning Resources
+* 💻 Student Portfolio
+* 🌱 Open Source Journey
+* 🤝 Team Collaboration
 
 ---
 
